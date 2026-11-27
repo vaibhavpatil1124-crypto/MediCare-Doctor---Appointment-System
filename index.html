@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="MediCare - Find doctors, explore healthcare services and request an appointment.">
+  <title>MediCare | Doctor Appointment System</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <a class="logo" href="#home">Medi<span>Care</span>.</a>
+      <button class="menu-btn" id="menuBtn" aria-label="Open navigation" aria-expanded="false">☰</button>
+      <nav id="mainNav">
+        <a href="#home">Home</a>
+        <a href="#doctors">Find Doctors</a>
+        <a href="#services">Services</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <a class="btn" href="#appointment">Book Appointment</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="container hero-grid">
+        <div>
+          <div class="eyebrow">Your health, our priority</div>
+          <h1>Find the right care.<br><span>Feel better.</span></h1>
+          <p>Explore healthcare services, browse specialist doctor profiles and send an appointment request through one simple website.</p>
+          <div class="hero-actions">
+            <a class="btn" href="#doctors">Find a Doctor</a>
+            <a class="btn btn-outline" href="#services">Explore Services</a>
+          </div>
+        </div>
+        <div class="hero-card">
+          <div class="hero-visual" aria-label="Healthcare illustration">🩺</div>
+          <div class="quick-info">
+            <div><strong>6</strong><small>Specialists</small></div>
+            <div><strong>6</strong><small>Services</small></div>
+            <div><strong>24/7</strong><small>Website access</small></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="doctors">
+      <div class="container">
+        <div class="section-head">
+          <div class="eyebrow">Meet our specialists</div>
+          <h2>Find Doctors</h2>
+          <p>Browse the sample doctor profiles below. Use the search box to filter by name or speciality.</p>
+        </div>
+        <div class="search-row">
+          <input id="doctorSearch" type="search" placeholder="Search doctor or speciality..." aria-label="Search doctors">
+          <button class="btn" id="searchBtn" type="button">Search</button>
+        </div>
+        <div class="doctor-grid" id="doctorGrid">
+          <article class="doctor-card" data-search="dr ananya sharma cardiologist heart">
+            <div class="avatar">👩‍⚕️</div>
+            <h3>Dr. Ananya Sharma</h3>
+            <p>Cardiologist</p>
+            <span class="tag">Heart Care</span>
+            <button class="btn book-doctor" data-doctor="Dr. Ananya Sharma">Book Appointment</button>
+          </article>
+          <article class="doctor-card" data-search="dr rohan mehta dermatologist skin">
+            <div class="avatar">👨‍⚕️</div>
+            <h3>Dr. Rohan Mehta</h3>
+            <p>Dermatologist</p>
+            <span class="tag">Skin Care</span>
+            <button class="btn book-doctor" data-doctor="Dr. Rohan Mehta">Book Appointment</button>
+          </article>
+          <article class="doctor-card" data-search="dr priya nair pediatrician children">
+            <div class="avatar">👩‍⚕️</div>
+            <h3>Dr. Priya Nair</h3>
+            <p>Pediatrician</p>
+            <span class="tag">Child Health</span>
+            <button class="btn book-doctor" data-doctor="Dr. Priya Nair">Book Appointment</button>
+          </article>
+          <article class="doctor-card" data-search="dr arjun patel neurologist brain">
+            <div class="avatar">👨‍⚕️</div>
+            <h3>Dr. Arjun Patel</h3>
+            <p>Neurologist</p>
+            <span class="tag">Brain & Nerves</span>
+            <button class="btn book-doctor" data-doctor="Dr. Arjun Patel">Book Appointment</button>
+          </article>
+          <article class="doctor-card" data-search="dr sneha kulkarni dentist dental teeth">
+            <div class="avatar">👩‍⚕️</div>
+            <h3>Dr. Sneha Kulkarni</h3>
+            <p>Dentist</p>
+            <span class="tag">Dental Care</span>
+            <button class="btn book-doctor" data-doctor="Dr. Sneha Kulkarni">Book Appointment</button>
+          </article>
+          <article class="doctor-card" data-search="dr kabir singh orthopedist bone joint">
+            <div class="avatar">👨‍⚕️</div>
+            <h3>Dr. Kabir Singh</h3>
+            <p>Orthopedist</p>
+            <span class="tag">Bone & Joint</span>
+            <button class="btn book-doctor" data-doctor="Dr. Kabir Singh">Book Appointment</button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="services" class="services-section">
+      <div class="container">
+        <div class="section-head">
+          <div class="eyebrow">What we offer</div>
+          <h2>Our Healthcare Services</h2>
+          <p>Explore the main healthcare categories presented by MediCare.</p>
+        </div>
+        <div class="service-grid">
+          <article class="service-card">
+            <div class="service-icon">❤️</div>
+            <h3>Cardiology</h3>
+            <p>Information and specialist care for heart health.</p>
+          </article>
+          <article class="service-card">
+            <div class="service-icon">🧴</div>
+            <h3>Dermatology</h3>
+            <p>Healthcare information for skin, hair and nails.</p>
+          </article>
+          <article class="service-card">
+            <div class="service-icon">🧒</div>
+            <h3>Pediatrics</h3>
+            <p>Healthcare services focused on children.</p>
+          </article>
+          <article class="service-card">
+            <div class="service-icon">🧠</div>
+            <h3>Neurology</h3>
+            <p>Specialist information about the brain and nerves.</p>
+          </article>
+          <article class="service-card">
+            <div class="service-icon">🦷</div>
+            <h3>Dental Care</h3>
+            <p>Oral health and dental care information.</p>
+          </article>
+          <article class="service-card">
+            <div class="service-icon">🦴</div>
+            <h3>Orthopedics</h3>
+            <p>Care information for bones, joints and muscles.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="about">
+      <div class="container about-grid">
+        <div class="about-art">🏥</div>
+        <div class="about-copy">
+          <div class="eyebrow">About MediCare</div>
+          <h2>Healthcare information in one place.</h2>
+          <p>MediCare is a doctor appointment website frontend concept designed to make doctor-related information and healthcare services easier to explore.</p>
+          <p>Visitors can browse sample specialist profiles, learn about service categories and enter their details in the appointment request form.</p>
+          <ul class="check-list">
+            <li>Simple and clear website navigation</li>
+            <li>Sample doctor and healthcare service sections</li>
+            <li>Responsive design for mobile and desktop</li>
+            <li>Client-side appointment form validation</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="booking" id="appointment">
+      <div class="container">
+        <div class="section-head">
+          <div class="eyebrow">Take the next step</div>
+          <h2>Request an Appointment</h2>
+          <p>Enter your details in the form. This demonstration validates the information in your browser.</p>
+        </div>
+        <div class="booking-wrap">
+          <form id="appointmentForm">
+            <div class="form-grid">
+              <div class="field">
+                <label for="patientName">Full Name *</label>
+                <input id="patientName" name="patientName" type="text" placeholder="Enter your full name" required minlength="2">
+              </div>
+              <div class="field">
+                <label for="email">Email Address *</label>
+                <input id="email" name="email" type="email" placeholder="name@example.com" required>
+              </div>
+              <div class="field">
+                <label for="phone">Phone Number *</label>
+                <input id="phone" name="phone" type="tel" placeholder="10-digit phone number" pattern="[0-9]{10}" maxlength="10" required>
+              </div>
+              <div class="field">
+                <label for="doctor">Select Doctor *</label>
+                <select id="doctor" name="doctor" required>
+                  <option value="">Choose a doctor</option>
+                  <option>Dr. Ananya Sharma</option>
+                  <option>Dr. Rohan Mehta</option>
+                  <option>Dr. Priya Nair</option>
+                  <option>Dr. Arjun Patel</option>
+                  <option>Dr. Sneha Kulkarni</option>
+                  <option>Dr. Kabir Singh</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="date">Preferred Date *</label>
+                <input id="date" name="date" type="date" required>
+              </div>
+              <div class="field">
+                <label for="time">Preferred Time *</label>
+                <select id="time" name="time" required>
+                  <option value="">Choose a time</option>
+                  <option>09:00 AM</option>
+                  <option>10:00 AM</option>
+                  <option>11:00 AM</option>
+                  <option>12:00 PM</option>
+                  <option>02:00 PM</option>
+                  <option>03:00 PM</option>
+                  <option>04:00 PM</option>
+                </select>
+              </div>
+              <div class="field full">
+                <label for="reason">Reason for Visit</label>
+                <textarea id="reason" name="reason" placeholder="Briefly describe the reason for your appointment (optional)"></textarea>
+              </div>
+              <div class="field full">
+                <button class="btn" type="submit">Submit Appointment Request</button>
+              </div>
+            </div>
+            <p class="notice">* Required fields. Demo only: this frontend does not send, store or confirm appointments. Connect a secure backend and database before using it for real patients.</p>
+            <div id="formMessage" role="status" aria-live="polite"></div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact">
+      <div class="container">
+        <div class="section-head">
+          <div class="eyebrow">Get in touch</div>
+          <h2>Contact Information</h2>
+          <p>Demo contact details for the project interface. Replace them with verified clinic information before publication.</p>
+        </div>
+        <div class="contact-grid">
+          <div class="contact-item">
+            <div class="service-icon">📍</div>
+            <strong>Address</strong>
+            <p>Clinic address to be added</p>
+          </div>
+          <div class="contact-item">
+            <div class="service-icon">📞</div>
+            <strong>Phone</strong>
+            <p>Contact number to be added</p>
+          </div>
+          <div class="contact-item">
+            <div class="service-icon">✉️</div>
+            <strong>Email</strong>
+            <p>Official email to be added</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">© <span id="year"></span> MediCare — Doctor Appointment System | Project by Vaibhav Patil (ENG25AD0222)</div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
